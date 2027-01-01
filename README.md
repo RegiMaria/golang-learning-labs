@@ -7,6 +7,7 @@
 </div>
 
 - Material de estudos Go/Br: [Go para Iniciantes: Primeiros Passos em 2026](https://golang.com.br/aprenda/go-para-iniciantes/)
+- Roadmap 12 - Go: [Roadmap 12 semana Go](https://golang.com.br/aprenda/como-aprender-go/)
 
 ## Objetivo
 
