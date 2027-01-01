@@ -7,7 +7,9 @@
 </div>
 
 - Material de estudos Go/Br: [Go para Iniciantes: Primeiros Passos em 2026](https://golang.com.br/aprenda/go-para-iniciantes/)
-- Roadmap 12 - Go: [Roadmap 12 semana Go](https://golang.com.br/aprenda/como-aprender-go/)
+- Roadmap 12 semanas - Go: [Roadmap 12 semana Go](https://golang.com.br/aprenda/como-aprender-go/)
+- Caderno de exercícios 01 - [Caderno exercicicos](https://www.theknowledgeisle.com/downloads/golang-exercicios-d60de67a.pdf)
+- Caderno exercicios 02 - IFSP - [Caderno de exericios 02](https://cbt.ifsp.edu.br/images/Documentos/2021/CTII/CTII418_Go.pdf)
 
 ## Objetivo
 
